@@ -35,7 +35,7 @@
 ## 🌟 Featured Project Matrix (精选项目矩阵)
 
 ### 🧬 1. 生物医药与 mRNA/LNP 数字化 ·「信使引擎」工具矩阵 (Biotech & CMC)
-> 包含面向 mRNA/LNP 研发与生产的 **Materia ERP 全栈系统**，专为生物医药深度公众号**「信使引擎 (RNAscript)」**定制开发的内容生产闭环，以及用于学术文献挖掘与 PMC OA 全文批量采集的情报工具链（涵盖文献检索分层、全文下载、选题规划、长文创作、标题摘要提取、视觉封面生成与排版内联渲染）。
+> 包含面向 mRNA/LNP 研发与生产的 **Materia ERP 全栈系统**，专为生物医药深度公众号**「信使引擎 (RNAscript)」**定制开发的内容生产闭环，以及用于学术文献挖掘与 PMC OA 全文批量采集的情报工具链（涵盖文献检索分层、全文下载、选题规划、长文创作、标题摘要提取、视觉封面生成、排版内联渲染与草稿箱自动投递）。
 
 | 项目 | 技术栈 / 规范 | 核心亮点与「信使引擎」定位 | 仓库链接 |
 | :--- | :--- | :--- | :---: |
@@ -47,13 +47,13 @@
 | **wechat-title-summary** | `Shell` `Prompt Engineering` | **「信使引擎」标题与摘要生成**：医药领域深度定制，≤40字标题 + ≤120字精炼摘要 + 4套风格模板 | [查看项目](https://github.com/rcrusoe88-bot/wechat-title-summary) |
 | **wechat-cover-design** | `Python` `AI Visual` | **「信使引擎」视觉封面设计 Skill**：13 套专业视觉主题体系，精准输出英文文生图 Prompt 与中文阐述 | [查看项目](https://github.com/rcrusoe88-bot/wechat-cover-design) |
 | **wechat-article-html** | `Python` `Inline CSS` | **「信使引擎」公众号排版转换器**：Word 一键转微信兼容内联 CSS HTML，针对 mRNA 深度内容定制主题 | [查看项目](https://github.com/rcrusoe88-bot/wechat-article-html) |
+| **wechat-draft-publisher** | `Python` `Node.js` `ego-browser` | **「信使引擎」公众号草稿箱投递**：排版安全结构改写 + 图片传公众号图床 + 固定品牌首图，自动粘贴进后台并填标题/摘要/封面、保存草稿 | [查看项目](https://github.com/rcrusoe88-bot/wechat-draft-publisher) |
 
 ### 🤖 2. AI 专项技能与 Agent Harness 工具链 (AI & Skills)
 | 项目 | 适用环境 / 类型 | 核心亮点 | 仓库链接 |
 | :--- | :--- | :--- | :---: |
 | **ppt-requirements-discovery** | `Claude Code` `Codex` | **PPT 需求前置勘测 Skill**：对话式需求澄清协议，制作幻灯片前自动对齐并产出标准化 Brief | [查看项目](https://github.com/rcrusoe88-bot/ppt-requirements-discovery) |
 | **rea** | `Multi-Agent` `Python` *(Fork)* | **智能体全栈逆向工程**：利用 Agent 驱动从应用高层行为到底层原生二进制的端到端逆向分析 | [查看项目](https://github.com/rcrusoe88-bot/rea) |
-| **taste-skill** | `Prompt Engineering` *(Fork)* | **Taste-Skill 审美引擎**：给 AI 注入工业级审美意识，杜绝同质化与代码 Slop 生成 | [查看项目](https://github.com/rcrusoe88-bot/taste-skill) |
 
 ### 🎨 3. 设计系统与现代全栈生态 (Design & Full-Stack)
 | 项目 | 技术栈 | 核心亮点 | 仓库链接 |
